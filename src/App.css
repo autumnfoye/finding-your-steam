@@ -1,3 +1,69 @@
+/* HOME PAGE - STEAM */
+
+.steamsection {
+  border: 4px solid black;
+  padding: 20px;
+}
+
+/* #steamheader {
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+} */
+
+.steamcard {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0,1fr));
+  gap: 12px;
+}
+
+.science {
+  border: 3px solid;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 3px;
+}
+
+.tech {
+  border: 3px solid;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 3px;
+}
+
+.engineer {
+  border: 3px solid;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 3px;
+}
+
+.art {
+  border: 3px solid;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 3px;
+}
+
+.math {
+  border: 3px solid;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* .counter {
   font-size: 16px;
   padding: 5px 10px;
